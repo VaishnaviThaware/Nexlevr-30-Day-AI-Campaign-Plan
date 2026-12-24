@@ -10,7 +10,7 @@ my Digital Marketing & AI Internship.
 
 ## Project Files
 - 📄 [Campaign Plan (PDF)](Nexlevr_30_Day_AI_Campaign_Plan.xlsx)
-- 📊 [Content Calendar (Spreadsheet)](NEXLEVR – 30-DAY AI CAMPAIGN PLAN.pdf)
+- 📊 [Content Calendar (Spreadsheet)](Nexlevr_30_Day_AI_Campaign_Plan.xlsx)
 - 🔗 [Google Doc](https://docs.google.com/document/d/1B94eHX80KH-soKDd0sqiiQjM1GB0usu3yrdMuOzHB9E/edit?usp=sharing)
 
 ## Ad Creatives
